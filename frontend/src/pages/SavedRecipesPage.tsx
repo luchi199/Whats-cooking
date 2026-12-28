@@ -14,7 +14,7 @@ export default function SavedRecipesPage() {
 
       <RecipeSearch searchQuery={searchQuery} setSearchQuery={setSearchQuery} />
 
-      <SavedRecipesList />
+      <SavedRecipesList searchQuery={searchQuery} />
     </>
   );
 }

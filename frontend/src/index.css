@@ -53,3 +53,7 @@ body {
 .heading-1 {
   @apply font-bold text-3xl tracking-wide;
 }
+
+.heading-2 {
+  @apply font-semibold text-2xl tracking-wide
+}

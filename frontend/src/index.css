@@ -43,5 +43,13 @@
 }
 
 body {
-  @apply font-manrope;
+  @apply bg-base-100 overflow-auto font-manrope text-base-content scrollbar-none;
+}
+
+.responsive-grid {
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+}
+
+.heading-1 {
+  @apply font-bold text-3xl tracking-wide;
 }
